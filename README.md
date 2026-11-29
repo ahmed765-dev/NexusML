@@ -372,16 +372,5 @@ Your datasets, analyses and reports live in `.agent_artifacts/` (or the mounted 
 
 ```bash
 python -m nexusml.cli data.csv "Your question" --auto-approve
-```
-
----
-
-## Team
-
-Ahmed Fekry Mohamed Tamea · Nesrin Gamal Mahmoud Elsayed
-
-Supervised by Eng. Mohamed Elmesawey
-
----
 
 *NexusML: ask a question, get an answer you can check.*
